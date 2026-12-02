@@ -5,12 +5,13 @@
   <div class="fenb-container">
     <div class="fenb-article-layout">
 
+      {{- $primary := index (partial "news-categories.html" .) 0 | default "" }}
       <div class="fenb-article-main">
-        <div class="fenb-article-divider{{ with .Params.category }} fenb-article-divider--{{ . }}{{ end }}"></div>
+        <div class="fenb-article-divider{{ with $primary }} fenb-article-divider--{{ . }}{{ end }}"></div>
         <h1 class="fenb-article-title">{{ .Title }}</h1>
-        <div class="fenb-article-divider{{ with .Params.category }} fenb-article-divider--{{ . }}{{ end }}"></div>
+        <div class="fenb-article-divider{{ with $primary }} fenb-article-divider--{{ . }}{{ end }}"></div>
         <div class="fenb-article-meta">
-          {{ with .Params.category }}<span class="fenb-news-category fenb-news-category--{{ . }}">{{ i18n . }}</span>{{ end }}
+          {{ with $primary }}<span class="fenb-news-category fenb-news-category--{{ . }}">{{ i18n . }}</span>{{ end }}
           {{- $dateStr := partial "news-date.html" (dict "date" .Date "month" "long") -}}
           <time datetime="{{ .Date.Format "2006-01-02" }}">{{ $dateStr }}</time>
         </div>

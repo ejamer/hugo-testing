@@ -21,7 +21,9 @@
 
     document.querySelectorAll('.fenb-news-card').forEach(function (card) {
       // No category selected means no filtering by category — show everything.
-      var catMatch    = active.length === 0 || active.indexOf(card.dataset.category) !== -1;
+      // A card lists all its categories, space-separated (e.g. "national results").
+      var cats        = (card.dataset.categories || '').split(' ');
+      var catMatch    = active.length === 0 || cats.some(function (c) { return active.indexOf(c) !== -1; });
       var seasonMatch = season === 'all' || card.dataset.season === season;
       var show = catMatch && seasonMatch;
       card.hidden = !show;

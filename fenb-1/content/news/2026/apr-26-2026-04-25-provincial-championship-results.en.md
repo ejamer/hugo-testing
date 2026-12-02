@@ -1,10 +1,12 @@
 ---
 title: "NB Provincials 2026 — Results"
 date: 2026-04-26
-category: results
+category: [provincial, results]
 results_table: true
 summary: "Podium results from the 2026 NB Provincial Fencing Championships, held April 25–26 in Moncton."
 ---
+
+{{< host-logo id="FENB" >}}
 
 The 2026 NB Provincial Fencing Championships took place April 25–26 in Moncton, with athletes from New Brunswick and across the region competing in nine events across foil, épée, and sabre.
 

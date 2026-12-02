@@ -8,13 +8,15 @@
 {{- $page     := .page -}}
 {{- $heading  := .heading  | default "h2" -}}
 {{- $truncate := .truncate | default 160  -}}
+{{- $cats     := partial "news-categories.html" $page -}}
+{{- $primary  := index $cats 0 | default "" -}}
 <article class="fenb-news-card"
-  data-category="{{ $page.Params.category }}"
+  data-categories="{{ delimit $cats " " }}"
   data-season="{{ partial "news-season.html" $page.Date }}">
-  <div class="fenb-news-card-top{{ with $page.Params.category }} fenb-news-card-top--{{ . }}{{ end }}"></div>
+  <div class="fenb-news-card-top{{ with $primary }} fenb-news-card-top--{{ . }}{{ end }}"></div>
   <div class="fenb-news-card-body">
     <div class="fenb-news-card-meta">
-      {{ with $page.Params.category }}<span class="fenb-news-category fenb-news-category--{{ . }}">{{ i18n . }}</span>{{ end }}
+      {{ with $primary }}<span class="fenb-news-category fenb-news-category--{{ . }}">{{ i18n . }}</span>{{ end }}
       {{- $dateStr := partial "news-date.html" (dict "date" $page.Date "month" "long") -}}
       <time datetime="{{ $page.Date.Format "2006-01-02" }}">{{ $dateStr }}</time>
     </div>

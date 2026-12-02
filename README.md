@@ -66,7 +66,7 @@ Example: `content/news/2026/jun-01-provincial-team-announced.en.md` + `.fr.md`
 ---
 title: "Post title"
 date: 2026-06-01
-category: national   # canonical ID — same IDs used by events; drives badge colour and label
+category: [national, results]   # canonical ID(s) — same IDs used by events. A single value or a list; the first sets the badge and colours, all appear under their filter buttons
 summary: "One-sentence summary shown on the homepage card."
 update: "**Update:** The deadline has been extended to August 15, 2026."  # optional — alert banner above the article body, Markdown (no raw HTML)
 image: "images/event-logos/ecg.png"           # optional — centred logo above body (no leading slash)
@@ -93,9 +93,9 @@ Full post body here (Markdown).
 
 **Social share image (`og:image`):** every page shares the site default `images/og-default.png` (set in `hugo.toml` → `params.images`). Neither `image` nor `photos` is used automatically — Facebook crops to a 1.91:1 strip and needs at least 600×315 in JPEG/PNG/WebP, which tall flyers, small logos, headshots and `.avif` files fail. To hand-pick one, add `images: ["images/news/2026/share.jpg"]` to the front matter (no leading slash; ideally 1200×630 JPEG or PNG).
 
-**Host logo beside a section:** in multi-event articles, add `{{< host-logo id="DAM" >}}` on its own line under an event's `##` heading to float the host's logo beside that section's text. In a single-event article it can replace the top `image` — put it on its own line after the greeting so the logo sits beside the intro. Results articles have no greeting, so put it as the first line of the body. Use the host club's id if a club hosted the event, otherwise the sanctioning body's: `CFF` for Canada Cups, `FIE` for World Cups, `FEQ` for Quebec's Circuit des Jeunes. `id` is a club id from `data/clubs.yaml` or an organization id from `data/organizations.yaml` (e.g. `CFF`, `FIE`, `FEQ`); `src="images/..." alt="..."` works for one-offs. See [docs/STYLE_GUIDE.md](docs/STYLE_GUIDE.md).
+**Host logo beside a section:** in multi-event articles, add `{{< host-logo id="DAM" >}}` on its own line under an event's `##` heading to float the host's logo beside that section's text. In a single-event article it can replace the top `image` — put it on its own line after the greeting so the logo sits beside the intro. Results articles have no greeting, so put it as the first line of the body. Use the host club's id if a club hosted the event, otherwise the sanctioning body's: `CFF` for Canada Cups and May Nationals, `FENB` for the NB Provincial Championship, `FIE` for World Cups, `FEQ` for Quebec events. `id` is a club id from `data/clubs.yaml` or an organization id from `data/organizations.yaml` (e.g. `CFF`, `FIE`, `FEQ`); `src="images/..." alt="..."` works for one-offs. See [docs/STYLE_GUIDE.md](docs/STYLE_GUIDE.md).
 
-**Category values:** news articles share the same category IDs as events, plus the news-only `results`. See [docs/STYLE_GUIDE.md](docs/STYLE_GUIDE.md#news-category-colours) for IDs, badge labels, colours, and which category to pick.
+**Category values:** news articles share the same category IDs as events, plus the news-only `results`. An article can list several (`category: [competition, national]`). List the most important one first, since it sets the article's style. See [docs/STYLE_GUIDE.md](docs/STYLE_GUIDE.md#news-category-colours) for IDs, badge labels, colours, and which category to pick.
 
 **`results_table: true`** — add this field to any article that contains markdown tables of placements; it loads `results-table.js` which makes the tables sortable. It is independent of category.
 

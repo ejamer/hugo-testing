@@ -1,0 +1,14 @@
+{{- /*
+  Returns a news page's categories as a slice, whether front matter has a single value
+  (`category: results`) or a list (`category: [national, results]`). The first entry is
+  the primary category: it sets the badge and colours. All entries are used for filtering.
+  Call with: partial "news-categories.html" $page  → slice (empty if no category)
+*/ -}}
+{{- $c := .Params.category -}}
+{{- $out := slice -}}
+{{- if reflect.IsSlice $c -}}
+  {{- range $c }}{{ $out = $out | append (string .) }}{{ end -}}
+{{- else if $c -}}
+  {{- $out = slice (string $c) -}}
+{{- end -}}
+{{- return $out -}}

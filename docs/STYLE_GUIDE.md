@@ -501,6 +501,8 @@ When the first article of a new calendar year arrives, create the year subfolder
 
 News articles use the same category IDs as events, plus the news-only `results` category. Colours match the event categories with one exception: `competition` news posts (registrations) are plum, while `competition` events stay teal. That keeps registration posts visually distinct from teal `results` posts, the two most common article types. The badge label is looked up via i18n; never put a display string in the front matter.
 
+**Several categories:** `category` can be a single ID or a list, e.g. `category: [national, results]`. The **first** ID is the primary one: it alone sets the badge, card stripe and article dividers. Every listed ID puts the article under that filter button on `/news/`. The partial `news-categories.html` turns either form into a list, so templates must read categories through it rather than `.Params.category` directly.
+
 | `category` | Badge EN | Badge FR | CSS variable | Colour |
 |---|---|---|---|---|
 | `competition` | Competition | Compétition | `--cat-news-competition` | Plum (news only — competition **events** stay teal) |
@@ -513,10 +515,11 @@ News articles use the same category IDs as events, plus the news-only `results` 
 | `meeting` | FENB Meeting | Réunion FENB | `--cat-meeting` | Grey |
 
 **Typical mappings when writing news articles:**
-- Results from a national championship → `national`
-- Results from the NB Provincial Championship → `provincial`
-- Results from any other competition, NB-hosted or away → `results` (what `/fenb-content-add-results` writes)
-- Registration or announcement for a competition → `competition`
+- Results from a national event (Canada Cups, including the National Championships, and May Nationals) → `[national, results]`: crimson, so they stand out from regular results, and still under the Results filter
+- Results from the NB Provincial Championship → `[provincial, results]`
+- Results from any other competition, NB-hosted or away → `results`
+- Results articles open with the host or sanctioning body's logo (`{{</* host-logo id="CFF" */>}}` for national events, `FENB` for the NB Provincial Championship); see the `host-logo` shortcode above
+- Registration or announcement for a competition → `competition`; for a national event, `[competition, national]` so it also shows under National Event
 - Registration or announcement for a training camp / summer camp → `training`
 - Registration or announcement for a skills clinic (armoury, referee, etc.) → `clinic`
 - General announcements → `announcement`

@@ -1,7 +1,7 @@
 ---
 title: "2026 NB Interscholastic Fencing Finals — Results"
 date: 2026-06-16
-category: announcement
+category: results
 results_table: true
 summary: "Twenty-five student fencers from five Francophone schools in southeastern New Brunswick competed at Antonine-Maillet in Dieppe on June 5 — Antonine-Maillet won the champion school banner."
 image: "images/news/2026/interscholastic-finals-2026-results.jpg"

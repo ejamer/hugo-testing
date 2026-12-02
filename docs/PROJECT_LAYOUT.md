@@ -120,6 +120,7 @@ Check here before building a new component. Partials marked † have a full writ
 | `events-viewbar.html` † | Calendar / List toggle + Print / Subscribe bar |
 | `ics/` | iCalendar building blocks: escaping, line folding, VEVENT/VCALENDAR, per-event .ics URL and filename, Google Calendar link, Add to Calendar button |
 | `news-card.html` | One news card (data attributes for `news-filter.js`) |
+| `news-categories.html` | A news page's `category` (single value or list) as a list; first = primary |
 
 **Programs** (officials pages) †
 
