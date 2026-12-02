@@ -7,6 +7,7 @@ results_hide_placements: true
 summary: "Sammy Singh Ranger et Ethan Han ont représenté le Nouveau-Brunswick à la Coupe nord-américaine d'octobre de USA Fencing à Orlando, terminant tous deux dans le premier tiers d'un tableau de 153 escrimeurs à l'épée cadet masculin."
 image: "images/news/2026/october-nac-2026-logo.png"
 image_alt: "Coupe nord-américaine d'octobre 2026 — Orlando, Floride, du 9 au 12 octobre"
+card_logo: USAF
 ---
 
 Deux escrimeurs du Nouveau-Brunswick se sont rendus à Orlando, en Floride, pour la Coupe nord-américaine (NAC) d'octobre de USA Fencing, présentée du 9 au 12 octobre 2026 au Orange County Convention Center. Sammy Singh Ranger et Ethan Han ont pris part à l'épreuve d'épée cadet Challenger masculin.

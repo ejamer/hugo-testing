@@ -119,7 +119,8 @@ Check here before building a new component. Partials marked † have a full writ
 | `event-card.html` | One event card |
 | `events-viewbar.html` † | Calendar / List toggle + Print / Subscribe bar |
 | `ics/` | iCalendar building blocks: escaping, line folding, VEVENT/VCALENDAR, per-event .ics URL and filename, Google Calendar link, Add to Calendar button |
-| `news-card.html` | One news card (data attributes for `news-filter.js`) |
+| `news-card.html` | One news card (data attributes for `news-filter.js`; logo from `card_logo` or the first `host-logo`) |
+| `org-logo.html` | Resolves a club/organization id (or one-off path) to logo, dark variant and localized alt — used by `host-logo` and `news-card.html` |
 | `news-categories.html` | A news page's `category` (single value or list) as a list; first = primary |
 
 **Programs** (officials pages) †

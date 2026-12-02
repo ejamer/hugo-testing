@@ -1,0 +1,38 @@
+{{- /*
+  Resolves a club/organization logo. Shared by the host-logo shortcode and news-card.html.
+  Call with: (partial "org-logo.html" (dict "id" "CFF" "lang" "en"))
+         or: (partial "org-logo.html" (dict "src" "images/x.png" "src_dark" "images/x-dark.png" "alt" "X" "lang" "en"))
+    id       — looked up in data/clubs.yaml, then data/organizations.yaml (organizations win)
+    src      — one-off image path, no leading slash (used when id is empty or not found)
+    src_dark — optional dark-mode variant
+    alt      — overrides the looked-up name
+    lang     — page language; picks name_fr for organizations when set
+  Returns a dict: src, src_dark, alt, card_size ("small" shrinks a visually heavy logo on news cards). src is "" when nothing was found — the caller decides
+  whether that is an error.
+*/ -}}
+{{- $id := .id | default "" -}}
+{{- $src := .src | default "" -}}
+{{- $srcDark := .src_dark | default "" -}}
+{{- $alt := "" -}}
+{{- $cardSize := "" -}}
+{{- $lang := .lang | default "en" -}}
+{{- with $id -}}
+  {{- range hugo.Data.clubs.clubs -}}
+    {{- if eq .id $id -}}
+      {{- $src = .logo -}}
+      {{- $alt = .name -}}
+      {{- $cardSize = .card_size | default "" -}}
+    {{- end -}}
+  {{- end -}}
+  {{- range hugo.Data.organizations.organizations -}}
+    {{- if eq .id $id -}}
+      {{- $src = .logo -}}
+      {{- with .logo_dark }}{{ $srcDark = . }}{{ end -}}
+      {{- $alt = .name_en -}}
+      {{- $cardSize = .card_size | default "" -}}
+      {{- if and (eq $lang "fr") .name_fr }}{{ $alt = .name_fr }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $alt = .alt | default $alt -}}
+{{- return (dict "src" $src "src_dark" $srcDark "alt" $alt "card_size" $cardSize) -}}

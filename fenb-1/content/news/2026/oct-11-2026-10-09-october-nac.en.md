@@ -7,6 +7,7 @@ results_hide_placements: true
 summary: "Sammy Singh Ranger and Ethan Han represented New Brunswick at USA Fencing's October North American Cup in Orlando, both finishing in the top third of a 153-fencer Cadet Men's Épée field."
 image: "images/news/2026/october-nac-2026-logo.png"
 image_alt: "October North American Cup 2026 — Orlando, Florida, October 9–12"
+card_logo: USAF
 ---
 
 Two New Brunswick fencers travelled to Orlando, Florida for USA Fencing's October North American Cup (NAC), held October 9–12, 2026 at the Orange County Convention Center. Sammy Singh Ranger and Ethan Han competed in the Cadet Challenger Men's Épée event.

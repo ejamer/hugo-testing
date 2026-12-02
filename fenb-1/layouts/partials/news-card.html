@@ -10,15 +10,55 @@
 {{- $truncate := .truncate | default 160  -}}
 {{- $cats     := partial "news-categories.html" $page -}}
 {{- $primary  := index $cats 0 | default "" -}}
+{{- /*
+  Card logo (right of the badge/date block):
+    card_logo: false          — no logo
+    card_logo: CFF            — club/organization id
+    card_logo: images/x.png   — image path (no leading slash); optional card_logo_dark
+    (not set)                 — the article's first host-logo shortcode, if any
+*/ -}}
+{{- $lang     := $page.Language.Lang -}}
+{{- $cardLogo := $page.Params.card_logo -}}
+{{- $logo     := dict -}}
+{{- if eq $cardLogo false -}}
+{{- else if $cardLogo -}}
+  {{- if strings.Contains $cardLogo "/" -}}
+    {{- $logo = partial "org-logo.html" (dict "src" $cardLogo "src_dark" $page.Params.card_logo_dark "lang" $lang) -}}
+  {{- else -}}
+    {{- $logo = partial "org-logo.html" (dict "id" $cardLogo "lang" $lang) -}}
+    {{- if not $logo.src -}}
+      {{- errorf "news-card: card_logo %q not found in clubs.yaml or organizations.yaml — %s" $cardLogo $page.File.Path -}}
+    {{- end -}}
+  {{- end -}}
+{{- else -}}
+  {{- with index (findRESubmatch `\{\{[<%]\s*host-logo\s+([^}]*?)\s*/?[>%]\}\}` $page.RawContent 1) 0 -}}
+    {{- $args := index . 1 -}}
+    {{- $get := dict -}}
+    {{- range findRESubmatch `(id|src|src_dark|alt)="([^"]*)"` $args -}}
+      {{- $get = merge $get (dict (index . 1) (index . 2)) -}}
+    {{- end -}}
+    {{- $logo = partial "org-logo.html" (dict "id" $get.id "src" $get.src "src_dark" $get.src_dark "alt" $get.alt "lang" $lang) -}}
+  {{- end -}}
+{{- end -}}
 <article class="fenb-news-card"
   data-categories="{{ delimit $cats " " }}"
   data-season="{{ partial "news-season.html" $page.Date }}">
   <div class="fenb-news-card-top{{ with $primary }} fenb-news-card-top--{{ . }}{{ end }}"></div>
   <div class="fenb-news-card-body">
     <div class="fenb-news-card-meta">
-      {{ with $primary }}<span class="fenb-news-category fenb-news-category--{{ . }}">{{ i18n . }}</span>{{ end }}
-      {{- $dateStr := partial "news-date.html" (dict "date" $page.Date "month" "long") -}}
-      <time datetime="{{ $page.Date.Format "2006-01-02" }}">{{ $dateStr }}</time>
+      <div class="fenb-news-card-meta-text">
+        {{ with $primary }}<span class="fenb-news-category fenb-news-category--{{ . }}">{{ i18n . }}</span>{{ end }}
+        {{- $dateStr := partial "news-date.html" (dict "date" $page.Date "month" "long") -}}
+        <time datetime="{{ $page.Date.Format "2006-01-02" }}">{{ $dateStr }}</time>
+      </div>
+      {{- with $logo.src }}
+      <div class="fenb-news-card-logo{{ with $logo.card_size }} fenb-news-card-logo--{{ . }}{{ end }}">
+        <img src="{{ . | relURL }}" alt="{{ $logo.alt }}"{{ if $logo.src_dark }} class="fenb-news-card-logo-img--light"{{ end }} loading="lazy">
+        {{- with $logo.src_dark }}
+        <img src="{{ . | relURL }}" alt="{{ $logo.alt }}" class="fenb-news-card-logo-img--dark" loading="lazy">
+        {{- end }}
+      </div>
+      {{- end }}
     </div>
     {{ if eq $heading "h3" }}
     <h3 class="fenb-news-title"><a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a></h3>
