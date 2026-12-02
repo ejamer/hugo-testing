@@ -3,6 +3,13 @@
 # Logos live in static/images/organizations/. name_fr falls back to name_en if blank.
 # logo_dark is optional — a light-on-dark variant swapped in under dark mode.
 organizations:
+  - id: FIE
+    name_en: "International Fencing Federation (FIE)"
+    name_fr: "Fédération Internationale d'Escrime (FIE)"
+    logo: images/organizations/fie.svg
+    logo_dark: images/organizations/fie-dark.svg
+    website: "https://fie.org/"
+
   - id: CFF
     name_en: "Fencing Canada"
     name_fr: "Escrime Canada"
