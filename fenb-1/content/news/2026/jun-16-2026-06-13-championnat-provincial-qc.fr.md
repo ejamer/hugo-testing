@@ -1,11 +1,13 @@
 ---
 title: "Escrimeurs néo-brunswickois au Championnat provincial du Québec"
 date: 2026-06-16
-category: competition
+category: results
 results_table: true
 results_hide_placements: true
 summary: "Quatre escrimeurs néo-brunswickois ont participé au Championnat provincial du Québec à Rimouski, où LAU Marcena a remporté l'argent au fleuret senior féminin."
 ---
+
+{{< host-logo id="FEQ" >}}
 
 Quatre escrimeurs du Nouveau-Brunswick ont participé au Championnat provincial Junior, Senior, Vétéran, AAA à Rimouski, QC les 13 et 14 juin 2026. Les athlètes néo-brunswickois ont pris part à 3 épreuves en épée et en fleuret.
 

@@ -7,6 +7,8 @@ results_hide_placements: true
 summary: "Eight New Brunswick fencers competed at Circuit des Jeunes #1 in Gatineau, with Flynn Stevens and Simon Jamer each bringing home a bronze medal in sabre."
 ---
 
+{{< host-logo id="FEQ" >}}
+
 Eight New Brunswick fencers from Beaches Sabre Club East, Damocles Fencing Club and Fundy Fencing Club competed at Circuit des Jeunes #1, held October 31 and November 1, 2026 in Gatineau, Quebec. Together they took part in eight events across all three weapons.
 
 Congratulations to Flynn Stevens and Simon Jamer, who each reached the podium in sabre!

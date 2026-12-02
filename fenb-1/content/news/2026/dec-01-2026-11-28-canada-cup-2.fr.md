@@ -1,11 +1,13 @@
 ---
 title: "Résultats finaux : les escrimeurs du N.-B. à la Coupe Canada #2"
 date: 2026-12-01
-category: national
+category: [national, results]
 results_table: true
 results_hide_placements: true
 summary: "Trois escrimeurs du Nouveau-Brunswick, rejoints par Zhirong (Jerry) Zhang, ancien membre du Damocles, ont participé à sept épreuves de la Coupe Canada #2 à Richmond (C.-B.), menés par Flynn Stevens, dans le top 10 au sabre cadet masculin."
 ---
+
+{{< host-logo id="CFF" >}}
 
 La Coupe Canada #2 s'est déroulée à Richmond (C.-B.) du 28 au 30 novembre 2026.
 

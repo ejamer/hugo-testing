@@ -7,6 +7,7 @@ results_hide_placements: true
 summary: "Sammy Singh Ranger represented New Brunswick at USA Fencing's November North American Cup in Columbus, finishing in the top third of a 136-fencer Cadet Men's Épée field."
 image: "images/news/2026/november-nac-2026-logo.png"
 image_alt: "November North American Cup 2026 — Columbus, Ohio, November 20–23"
+card_logo: USAF
 ---
 
 New Brunswick fencer Sammy Singh Ranger travelled to Columbus, Ohio for USA Fencing's November North American Cup (NAC), held November 20–23, 2026 at the Greater Columbus Convention Center. Sammy competed in the Cadet Challenger Men's Épée event.

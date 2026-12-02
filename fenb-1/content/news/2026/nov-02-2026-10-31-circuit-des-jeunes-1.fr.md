@@ -7,6 +7,8 @@ results_hide_placements: true
 summary: "Huit escrimeurs du Nouveau-Brunswick ont pris part au Circuit des Jeunes #1 à Gatineau, où Flynn Stevens et Simon Jamer ont chacun remporté une médaille de bronze au sabre."
 ---
 
+{{< host-logo id="FEQ" >}}
+
 Huit escrimeurs du Nouveau-Brunswick des clubs Beaches Sabre Club East, Damocles Fencing Club et Fundy Fencing Club ont participé au Circuit des Jeunes #1, présenté les 31 octobre et 1er novembre 2026 à Gatineau (Québec). Ensemble, ils ont pris part à huit épreuves dans les trois armes.
 
 Félicitations à Flynn Stevens et à Simon Jamer, qui sont tous deux montés sur le podium au sabre!

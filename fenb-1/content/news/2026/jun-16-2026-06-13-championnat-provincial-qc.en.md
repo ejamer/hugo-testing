@@ -1,11 +1,13 @@
 ---
 title: "New Brunswick Fencers at the Québec Provincial Championships"
 date: 2026-06-16
-category: competition
+category: results
 results_table: true
 results_hide_placements: true
 summary: "Four New Brunswick fencers competed at the Québec Provincial Championships in Rimouski, with LAU Marcena earning silver in Senior Women's Foil."
 ---
+
+{{< host-logo id="FEQ" >}}
 
 Four New Brunswick fencers travelled to Rimouski, QC on June 13–14, 2026 for the Championnat provincial Junior, Senior, Vétéran, AAA (Québec Provincial Championships). NB athletes appeared in 3 events across Épée and Foil.
 

@@ -158,16 +158,18 @@ Translate event name headings fully, with the weapon first and the category and 
 ## Step 7 — Write files
 
 1. Full slug: `{tournament-start-date}-{suffix}` (e.g. `2026-05-15-may-nationals`).
-2. From the repo root, run `scripts/create-news-stub.sh {publication-date} {slug} results`. It creates the year folder's `_index` files if needed and writes empty stubs at `fenb-1/content/news/{year}/{mon}-{dd}-{slug}.{en,fr}.md` (`{year}`, `{mon}`, `{dd}` come from the **publication date**), printing the paths. If it exits with an error (e.g. the article already exists), report it and stop.
+2. Pick `{category}` per [docs/STYLE_GUIDE.md](docs/STYLE_GUIDE.md#news-category-colours): `[national, results]` for national events (Canada Cups, National Championships, May Nationals), `[provincial, results]` for the NB Provincial Championship, otherwise `results`. Pick the logo the same way: the host club's id if a club hosted it, otherwise the sanctioning body's (`CFF` national events, `FENB` NB Provincials, `FIE` World Cups, `FEQ` Quebec events). For a USA Fencing NAC, omit the `host-logo` line; instead add `image: "images/news/{year}/{month}-nac-{year}-logo.png"` (the event's NAC logo, if the user supplied one), `image_alt`, and `card_logo: USAF` to both files' front matter. If no logo fits, omit the `host-logo` line. The first host logo also shows on the news card; if the only logo is an event logo in `image`, add `card_logo: "{same path}"` to both files' front matter instead. From the repo root, run `scripts/create-news-stub.sh {publication-date} {slug} {first-category}`. The script takes one ID; the full list goes into the front matter below. It creates the year folder's `_index` files if needed and writes empty stubs at `fenb-1/content/news/{year}/{mon}-{dd}-{slug}.{en,fr}.md` (`{year}`, `{mon}`, `{dd}` come from the **publication date**), printing the paths. If it exits with an error (e.g. the article already exists), report it and stop.
 3. Read the EN stub, then overwrite it with:
    ```yaml
    ---
    title: "{English title}"
    date: {YYYY-MM-DD}
-   category: results
+   category: {category}
    results_table: true
    summary: "{One-sentence English summary for the homepage card}"
    ---
+
+   {{< host-logo id="{logo-id}" >}}
 
    {EN article body}
    ```
@@ -179,10 +181,12 @@ Translate event name headings fully, with the weapon first and the category and 
    ---
    title: "{French title}"
    date: {YYYY-MM-DD}
-   category: results
+   category: {category}
    results_table: true
    summary: "{One-sentence French summary for the homepage card}"
    ---
+
+   {{< host-logo id="{logo-id}" >}}
 
    {FR article body}
    ```

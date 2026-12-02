@@ -7,6 +7,7 @@ results_hide_placements: true
 summary: "Sammy Singh Ranger a représenté le Nouveau-Brunswick à la Coupe nord-américaine de novembre de USA Fencing à Columbus, terminant dans le premier tiers d'un tableau de 136 escrimeurs à l'épée cadet masculin."
 image: "images/news/2026/november-nac-2026-logo.png"
 image_alt: "Coupe nord-américaine de novembre 2026 — Columbus, Ohio, du 20 au 23 novembre"
+card_logo: USAF
 ---
 
 L'escrimeur néo-brunswickois Sammy Singh Ranger s'est rendu à Columbus, en Ohio, pour la Coupe nord-américaine (NAC) de novembre de USA Fencing, présentée du 20 au 23 novembre 2026 au Greater Columbus Convention Center. Sammy a pris part à l'épreuve d'épée cadet Challenger masculin.

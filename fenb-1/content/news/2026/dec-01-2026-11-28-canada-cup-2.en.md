@@ -1,11 +1,13 @@
 ---
 title: "Final Results: NB Fencers at Canada Cup #2"
 date: 2026-12-01
-category: national
+category: [national, results]
 results_table: true
 results_hide_placements: true
 summary: "Three fencers from New Brunswick, joined by Damocles alumnus Zhirong (Jerry) Zhang, competed in seven events at Canada Cup #2 in Richmond, BC, led by Flynn Stevens' top-10 finish in Cadet Men's Sabre."
 ---
+
+{{< host-logo id="CFF" >}}
 
 Canada Cup #2 took place in Richmond, BC from November 28 to 30, 2026.
 

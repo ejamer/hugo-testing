@@ -10,8 +10,9 @@
 {{- $eventCatOrder := hugo.Data.event_categories.event_categories -}}
 {{- $usedCats := slice -}}
 {{- range $allPages -}}
-  {{- $c := .Params.category -}}
-  {{- if and $c (not (in $usedCats $c)) -}}{{- $usedCats = $usedCats | append $c -}}{{- end -}}
+  {{- range partial "news-categories.html" . -}}
+    {{- if not (in $usedCats .) -}}{{- $usedCats = $usedCats | append . -}}{{- end -}}
+  {{- end -}}
 {{- end -}}
 {{- $cats := slice -}}
 {{- range $eventCatOrder -}}{{- if in $usedCats . -}}{{- $cats = $cats | append . -}}{{- end -}}{{- end -}}

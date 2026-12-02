@@ -269,7 +269,17 @@ The Damocles Fencing Club is hosting…
 - **`id`** — looks up `data/clubs.yaml` (club `id`, e.g. `DAM`), then `data/organizations.yaml` (non-club bodies, e.g. `CFF` for Fencing Canada). The logo path and alt text come from the data file, and organizations get a bilingual `name_en`/`name_fr`, so the same line works in both language files. Add recurring non-club logos (national/regional federations, Games organizers) to `organizations.yaml` rather than hard-coding paths in articles.
 - **`src` + `alt`** — one-off image instead of an `id` (no leading slash). **`alt`** also overrides the looked-up name. **`src_dark`** (or `logo_dark` in `organizations.yaml`) — optional dark-mode variant.
 
-Rendered as `figure.fenb-host-logo` (in `fenb-news.css`): floated right at 130px on desktop, centred above the text at 110px under 540px. `h2`, `h3` and `table` inside `.fenb-article-body` have `clear: both`, so the logo never sits beside the next heading or a schedule table. The template errors at build time if an `id` doesn't match a club or organization.
+Rendered as `figure.fenb-host-logo` (in `fenb-news.css`): floated right at 130px on desktop, centred above the text at 110px under 540px. `h2`, `h3` and `table` inside `.fenb-article-body` have `clear: both`, so the logo never sits beside the next heading or a schedule table. The template errors at build time if an `id` doesn't match a club or organization. The lookup lives in `partials/org-logo.html`, shared with the news card logo below. Keep attribute values in double quotes — the card reads the first host-logo's `id`/`src`/`src_dark`/`alt` from the raw Markdown.
+
+### `fenb-news-card-logo` — logo on a news card
+
+`news-card.html` stacks the category badge over the date (`.fenb-news-card-meta-text`) and, when the article has a logo, puts it on the right of that block (`.fenb-news-card-logo`: 40px tall, max 96px wide). The meta row has `min-height: 40px`, so cards with and without a logo line up. The logo comes from:
+
+1. `card_logo` front matter — a club/organization id (looked up like `host-logo`; errors at build time if not found), an image path with optional `card_logo_dark`, or `false` for no logo;
+2. otherwise the article's first `host-logo` shortcode;
+3. otherwise none. The top `image` is never used automatically — it's often a photo or poster — so set `card_logo` when an article's only logo is an event logo in `image`.
+
+Sizing uses the image's whole canvas, so empty margin in the file shrinks the visible logo: `FENB` points at cropped copies (`images/organizations/fenb-small{,-dark}.svg`, tighter `viewBox`) because the originals in `images/fenb-logo/` sit in a square canvas that's half empty. Tall, narrow logos (e.g. Fencing Canada) will still look small at 40px. Dense or wide logos look heavier than the rest at full height: set `card_size: small` on the club/organization entry to add `fenb-news-card-logo--small` (34px; used by `FENB` and `FEQ`, sized to match the Damocles logo's visual weight). It affects cards only, not the article `host-logo`. Dark-mode swap uses `.fenb-news-card-logo-img--light/--dark`, driven by the org's `logo_dark` or `card_logo_dark`. A logo with dark lettering and no `logo_dark` (e.g. Fencing Canada) nearly disappears on dark cards — see the `image_dark` guidance above before making a variant.
 
 ### `fenb-article-photo-gallery` — optional photo grid at the bottom of a news article
 
@@ -501,6 +511,8 @@ When the first article of a new calendar year arrives, create the year subfolder
 
 News articles use the same category IDs as events, plus the news-only `results` category. Colours match the event categories with one exception: `competition` news posts (registrations) are plum, while `competition` events stay teal. That keeps registration posts visually distinct from teal `results` posts, the two most common article types. The badge label is looked up via i18n; never put a display string in the front matter.
 
+**Several categories:** `category` can be a single ID or a list, e.g. `category: [national, results]`. The **first** ID is the primary one: it alone sets the badge, card stripe and article dividers. Every listed ID puts the article under that filter button on `/news/`. The partial `news-categories.html` turns either form into a list, so templates must read categories through it rather than `.Params.category` directly.
+
 | `category` | Badge EN | Badge FR | CSS variable | Colour |
 |---|---|---|---|---|
 | `competition` | Competition | Compétition | `--cat-news-competition` | Plum (news only — competition **events** stay teal) |
@@ -513,10 +525,11 @@ News articles use the same category IDs as events, plus the news-only `results` 
 | `meeting` | FENB Meeting | Réunion FENB | `--cat-meeting` | Grey |
 
 **Typical mappings when writing news articles:**
-- Results from a national championship → `national`
-- Results from the NB Provincial Championship → `provincial`
-- Results from any other competition, NB-hosted or away → `results` (what `/fenb-content-add-results` writes)
-- Registration or announcement for a competition → `competition`
+- Results from a national event (Canada Cups, including the National Championships, and May Nationals) → `[national, results]`: crimson, so they stand out from regular results, and still under the Results filter
+- Results from the NB Provincial Championship → `[provincial, results]`
+- Results from any other competition, NB-hosted or away → `results`
+- Results articles open with the host or sanctioning body's logo (`{{</* host-logo id="CFF" */>}}` for national events, `FENB` for the NB Provincial Championship); see the `host-logo` shortcode above
+- Registration or announcement for a competition → `competition`; for a national event, `[competition, national]` so it also shows under National Event
 - Registration or announcement for a training camp / summer camp → `training`
 - Registration or announcement for a skills clinic (armoury, referee, etc.) → `clinic`
 - General announcements → `announcement`

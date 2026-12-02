@@ -1,11 +1,13 @@
 ---
 title: "Les escrimeurs du Nouveau-Brunswick aux Championnats nationaux de mai 2026"
 date: 2026-05-18
-category: national
+category: [national, results]
 results_table: true
 results_hide_placements: true
 summary: "Trente-six escrimeurs néo-brunswickois ont participé à 31 épreuves aux Championnats nationaux de mai 2026 à Québec, Wendy Yano remportant deux médailles d'or en sabre vétéran."
 ---
+
+{{< host-logo id="CFF" >}}
 
 Trente-six escrimeurs du Nouveau-Brunswick se sont rendus à Québec du 15 au 18 mai 2026 pour les Championnats nationaux de mai 2026, l'un des grands rendez-vous du calendrier canadien d'escrime. Les athlètes néo-brunswickois ont participé à 31 des 53 épreuves, dans les trois armes et plusieurs catégories d'âge.
 

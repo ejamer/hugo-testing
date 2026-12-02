@@ -2,13 +2,36 @@
 # used by the host-logo shortcode (layouts/shortcodes/host-logo.html).
 # Logos live in static/images/organizations/. name_fr falls back to name_en if blank.
 # logo_dark is optional — a light-on-dark variant swapped in under dark mode.
+# card_size: small is optional — news cards show the logo at 34px instead of 40px (for dense/wide logos).
 organizations:
+  - id: FENB
+    name_en: "Fencing-Escrime NB"
+    name_fr: ""
+    logo: images/organizations/fenb-small.svg            # cropped copy of fenb-logo/…Small-FullColour.svg (no empty margin)
+    logo_dark: images/organizations/fenb-small-dark.svg  # cropped copy of fenb-logo/…Small-OneColour-White.svg
+    website: ""
+    card_size: small     # shrink on news cards — dense logo looks heavier than others
+
+  - id: FIE
+    name_en: "International Fencing Federation (FIE)"
+    name_fr: "Fédération Internationale d'Escrime (FIE)"
+    logo: images/organizations/fie.svg
+    logo_dark: images/organizations/fie-dark.svg
+    website: "https://fie.org/"
+
   - id: CFF
     name_en: "Fencing Canada"
     name_fr: "Escrime Canada"
     logo: images/organizations/fencing-canada.png
     logo_dark: ""
     website: "https://fencing.ca/"
+
+  - id: USAF
+    name_en: "USA Fencing"
+    name_fr: ""
+    logo: images/organizations/usa-fencing.png
+    logo_dark: images/organizations/usa-fencing-dark.png
+    website: "https://www.usafencing.org/"
 
   - id: OFA
     name_en: "Ontario Fencing Association"
@@ -23,6 +46,7 @@ organizations:
     logo: images/organizations/federation-escrime-quebec.png
     logo_dark: ""
     website: "https://escrimequebec.qc.ca/"
+    card_size: small     # shrink on news cards — dense logo looks heavier than others
 
   - id: ENG
     name_en: "Halifax Enguardians Fencing Club"

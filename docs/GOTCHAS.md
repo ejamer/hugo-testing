@@ -136,6 +136,21 @@ Caught on `.fenb-hof-filter-badge` (used `display: inline-flex`, stayed visible 
 
 ---
 
+## News `category` can be a list — never read `.Params.category` directly
+
+A news article's `category` is either a single ID (`results`) or a list (`[national, results]`, first = primary). Code that reads `.Params.category` directly works for single values but silently breaks on lists: the build passes, yet `fenb-news-category--{{ . }}` renders as a bogus class like `fenb-news-category--[national results]` (no badge colour), `i18n` finds no label, and the filter gets an unknown value.
+
+Fix: always go through the partial, which returns a list either way:
+
+```go-html-template
+{{ $cats := partial "news-categories.html" $page }}   {{/* all IDs: filtering */}}
+{{ $primary := index $cats 0 | default "" }}         {{/* first ID: badge, colours */}}
+```
+
+Applies to any new template that shows or filters news by category (homepage blocks, related-news sidebars, RSS, JSON-LD). Hall of Fame `category` is a separate field on different pages and is always a list.
+
+---
+
 ## `hugo server` keeps serving deleted partials
 
 After deleting or renaming a partial, a long-running `hugo server` can keep a stale template state and serve pages with whole sections silently missing — no error in the server log, the page just ends early or renders without its main content (2026-10-15: the homepage lost every event card after `partials/ics/add-menu.html` was replaced). Restart the server after removing or renaming partials, and when verifying template output prefer a fresh build into a scratch directory (`hugo --environment development -d <scratch>`) over the running server. Don't use `make build`/`make build-prod` for that while someone's `make serve` is running — both `clean` away `fenb-1/public/`, which `make serve` serves from.

@@ -1,11 +1,13 @@
 ---
 title: "Résultats finaux : les escrimeurs du N.-B. à la Coupe Canada #1 Sylvie Clément Memorial"
 date: 2026-09-26
-category: national
+category: [national, results]
 results_table: true
 results_hide_placements: true
 summary: "Résultats finaux des dix escrimeurs du Nouveau-Brunswick à la Coupe Canada #1 Sylvie Clément Memorial à Montréal, menés par la 5e place de Flynn Stevens au sabre cadet masculin."
 ---
+
+{{< host-logo id="CFF" >}}
 
 Le Nouveau-Brunswick a envoyé dix escrimeurs à Montréal, QC ce week-end pour la Coupe Canada #1 — Championnats nationaux seniors, en hommage à Sylvie Clément, du 25 au 27 septembre 2026. Les escrimeurs du N.-B. ont pris part à dix épreuves au cours des trois jours.
 

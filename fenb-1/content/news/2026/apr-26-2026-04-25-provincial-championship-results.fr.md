@@ -1,10 +1,12 @@
 ---
 title: "Championnat provincial NB 2026 — Résultats"
 date: 2026-04-26
-category: results
+category: [provincial, results]
 results_table: true
 summary: "Résultats du podium au Championnat provincial d'escrime du Nouveau-Brunswick 2026, tenu les 25 et 26 avril à Moncton."
 ---
+
+{{< host-logo id="FENB" >}}
 
 Le Championnat provincial d'escrime du Nouveau-Brunswick 2026 s'est tenu les 25 et 26 avril à Moncton, réunissant des athlètes du Nouveau-Brunswick et de l'ensemble de la région pour neuf épreuves au fleuret, à l'épée et au sabre.
 

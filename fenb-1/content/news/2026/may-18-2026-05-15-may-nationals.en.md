@@ -1,11 +1,13 @@
 ---
 title: "New Brunswick Fencers at the 2026 May Nationals"
 date: 2026-05-18
-category: national
+category: [national, results]
 results_table: true
 results_hide_placements: true
 summary: "Thirty-six NB fencers competed across 31 events at the 2026 May Nationals in Quebec City, with Wendy Yano claiming two gold medals in veteran saber."
 ---
+
+{{< host-logo id="CFF" >}}
 
 Thirty-six New Brunswick fencers travelled to Quebec City from May 15–18, 2026 for the Championnats nationaux de mai 2026 (May Nationals), one of the marquee events on the Canadian fencing calendar. NB athletes appeared in 31 of the 53 events across all three weapons and multiple age categories.
 
