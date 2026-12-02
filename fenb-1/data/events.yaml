@@ -270,8 +270,8 @@ events:
     details_url_fr: "https://fencing.ca/fr/event/coupe-canada-n-2-2026-2027-richmond-c-b/"
     registration_url_en: "https://2mev.com/#!/events/canada-cup-2"
     registration_url_fr: ""
-    results_url_en: ""
-    results_url_fr: ""
+    results_url_en: "/news/2026/dec-01-2026-11-28-canada-cup-2/"
+    results_url_fr: "/fr/news/2026/dec-01-2026-11-28-canada-cup-2/"
 
   - title: "PEI Foil Invitational Tournament"
     title_fr: "Tournoi invitation de fleuret de l'Î.-P.-É."
