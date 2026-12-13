@@ -4,6 +4,10 @@ Items that need follow-up — kept current as pages are built and content is add
 
 ---
 
+## Circuit des Jeunes #2 (Longueuil) — day 2 results (2026-12-12)
+
+- [ ] **Add day 2 (foil/sabre, Dec 13) to the partial results article** `content/news/2026/dec-12-2026-12-12-circuit-des-jeunes-longueuil.{en,fr}.md`. Save the day-2 Final Results pages into `~/Downloads/Circuit des Jeunes Longueuil 2026`, re-run `/fenb-data-get-results`, then hand-edit the existing article (add a `## Day 2 — Sunday, December 13` section, drop "— Day 1 Results" from the title, update intro/summary/notable finishes). Don't create a second article. Then point `events.yaml` `results_url_en/_fr` for Circuit des Jeunes #2 at the article, replacing the FTL link that's there for live results.
+
 ## Events data — 2026–2027 season review (2026-09-15)
 
 `data/events.yaml` was populated for the full 2026–2027 season from the FENB tentative calendar (`~/Downloads/fenb_events/fenb 2026-2027 Calendar.pdf`), cross-referenced against the OFA and Quebec (FEQ) provisional calendars for out-of-province dates/locations. Needs a full review pass before publishing — in particular:
