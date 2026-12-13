@@ -1,7 +1,7 @@
 {
-  "version": "v0.8.10",
-  "released_at": "2026-12-13T00:34:12Z",
+  "version": "v0.8.10-dev",
+  "released_at": "2026-12-13T00:45:02Z",
   "released_by": "Edward Jamer <edw*****@g*****.com>",
-  "pr": "https://github.com/ejamer/hugo-testing/pull/145",
+  "pr": "https://github.com/ejamer/hugo-testing/pull/146",
   "commits_since_tag": 1
 }

@@ -20,6 +20,8 @@ Des escrimeurs du Nouveau-Brunswick se sont classés dans la première moitié d
 - Sophie Weed — Épée cadet féminin (12e sur 31)
 - Olivier Larocque — Épée cadet masculin (23e sur 50)
 
+Les épreuves U-13 et U-15 ont commencé par des rondes de poules — [épée U-13 féminin](https://www.fencingtimelive.com/events/results/85385E2CEEA04097B8BDF005D652DA50), [épée U-15 féminin](https://www.fencingtimelive.com/events/results/4C5B54D8DB694C90A9D339081B1A70B7) et [épée U-15 masculin](https://www.fencingtimelive.com/events/results/6127E543A17C427488635B8A1516A5F0) — qui ont réparti les escrimeurs dans des tableaux d'élimination directe de division 1 et de division 2.
+
 Les résultats des épreuves de fleuret et de sabre de dimanche seront ajoutés dès qu'ils seront disponibles. D'ici là, suivez les résultats en direct sur [FencingTimeLive](https://www.fencingtimelive.com/tournaments/eventSchedule/0DCFC49DD24F4DFB9C472350E8D515C7).
 
 ---
