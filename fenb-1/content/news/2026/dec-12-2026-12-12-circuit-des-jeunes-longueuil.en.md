@@ -11,7 +11,7 @@ summary: "Five New Brunswick fencers competed on the épée day of Circuit des J
 
 New Brunswick épéeists from Damocles Fencing Club, Escrime La Résistance Fencing and Fundy Fencing Club all competed on Saturday, December 12 at Circuit des Jeunes #2 in Longueuil, Quebec. Together, they took part in five events across the U-13, U-15 and Cadet categories.
 
-Olivier Larocque led the way, taking fifth place in the U-15 Men's Épée Division I event, after finishing second of 50 in the pool round. 
+Olivier Larocque led the way, taking fifth place in the U-15 Men's Épée Division 1 event, after finishing second of 50 in the pool round. 
 
 New Brunswick fencers finished in the top half of their fields in these events:
 
@@ -19,6 +19,8 @@ New Brunswick fencers finished in the top half of their fields in these events:
 - Maria Cielo Bagsican — U-13 Women's Épée, Division 1 (8th of 17)
 - Sophie Weed — Cadet Women's Épée (12th of 31)
 - Olivier Larocque — Cadet Men's Épée (23rd of 50)
+
+The U-13 and U-15 events opened with pool rounds — [U-13 Women's Épée](https://www.fencingtimelive.com/events/results/85385E2CEEA04097B8BDF005D652DA50), [U-15 Women's Épée](https://www.fencingtimelive.com/events/results/4C5B54D8DB694C90A9D339081B1A70B7) and [U-15 Men's Épée](https://www.fencingtimelive.com/events/results/6127E543A17C427488635B8A1516A5F0) — that seeded fencers into Division 1 and Division 2 direct elimination brackets.
 
 Results from Sunday's foil and sabre events will be added once they're available. Until then, follow the results live on [FencingTimeLive](https://www.fencingtimelive.com/tournaments/eventSchedule/0DCFC49DD24F4DFB9C472350E8D515C7).
 
