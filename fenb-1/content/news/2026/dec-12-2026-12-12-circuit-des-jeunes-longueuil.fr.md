@@ -5,6 +5,10 @@ category: results
 results_table: true
 results_hide_placements: true
 summary: "Neuf escrimeurs du Nouveau-Brunswick ont pris part au Circuit des Jeunes #2 à Longueuil, où Simon Jamer a remporté l'argent au sabre U-15 masculin, division 1."
+photos:
+  - src: "images/news/2026/circuit-des-jeunes-2-u15-sabre-podium.jpg"
+    alt: "Simon Jamer, vêtu d'une veste d'Équipe N.-B., sur le podium avec sa médaille d'argent au sabre U-15 masculin, division 1"
+    caption: "Simon Jamer (à gauche) avec sa médaille d'argent au sabre U-15 masculin, division 1"
 ---
 
 {{< host-logo id="FEQ" >}}

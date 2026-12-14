@@ -5,6 +5,10 @@ category: results
 results_table: true
 results_hide_placements: true
 summary: "Nine New Brunswick fencers competed at Circuit des Jeunes #2 in Longueuil, where Simon Jamer won silver in U-15 Men's Sabre Division 1."
+photos:
+  - src: "images/news/2026/circuit-des-jeunes-2-u15-sabre-podium.jpg"
+    alt: "Simon Jamer, in a Team NB jacket, on the podium with his silver medal for U-15 Men's Sabre Division 1"
+    caption: "Simon Jamer (left) with his silver medal in U-15 Men's Sabre, Division 1"
 ---
 
 {{< host-logo id="FEQ" >}}
