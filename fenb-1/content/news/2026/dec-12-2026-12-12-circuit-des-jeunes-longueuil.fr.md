@@ -1,28 +1,32 @@
 ---
-title: "Bon départ pour les escrimeurs du Nouveau-Brunswick au Circuit des Jeunes #2 — Résultats du jour 1"
+title: "Une médaille d'argent pour Simon Jamer couronne un beau week-end pour le Nouveau-Brunswick au Circuit des Jeunes #2"
 date: 2026-12-12
 category: results
 results_table: true
 results_hide_placements: true
-summary: "Cinq escrimeurs du Nouveau-Brunswick ont pris part à la journée d'épée du Circuit des Jeunes #2 à Longueuil, menés par la cinquième place d'Olivier Larocque à l'épée U-15 masculin, division 1."
+summary: "Neuf escrimeurs du Nouveau-Brunswick ont pris part au Circuit des Jeunes #2 à Longueuil, où Simon Jamer a remporté l'argent au sabre U-15 masculin, division 1."
 ---
 
 {{< host-logo id="FEQ" >}}
 
-Des épéistes du Nouveau-Brunswick des clubs Damocles Fencing Club, Escrime La Résistance Fencing et Fundy Fencing Club ont tous participé le samedi 12 décembre au Circuit des Jeunes #2 à Longueuil (Québec). Ensemble, ils ont pris part à cinq épreuves dans les catégories U-13, U-15 et cadet.
+Neuf escrimeurs du Nouveau-Brunswick des clubs Beaches Sabre Club East, Damocles Fencing Club, Escrime La Résistance Fencing et Fundy Fencing Club ont participé au Circuit des Jeunes #2, présenté les 12 et 13 décembre 2026 à Longueuil (Québec). Ensemble, ils ont pris part à huit épreuves dans les trois armes — l'épée le samedi, le fleuret et le sabre le dimanche.
 
-Olivier Larocque a mené le groupe en prenant la cinquième place à l'épée U-15 masculin, division 1, après avoir terminé 2e sur 50 en ronde de poules.
+Félicitations à Simon Jamer, qui a remporté l'argent au sabre U-15 masculin, division 1, après avoir terminé 8e sur 39 en ronde de poules!
 
-Des escrimeurs du Nouveau-Brunswick se sont classés dans la première moitié de leur tableau lors de ces épreuves :
+🥈 Simon Jamer — Sabre U-15 masculin, division 1
 
-- Olivier Larocque — Épée U-15 masculin, division 1 (5e sur 35)
-- Maria Cielo Bagsican — Épée U-13 féminin, division 1 (8e sur 17)
+Des escrimeurs du Nouveau-Brunswick se sont également classés dans la première moitié de leur tableau lors de ces épreuves :
+
 - Sophie Weed — Épée cadet féminin (12e sur 31)
 - Olivier Larocque — Épée cadet masculin (23e sur 50)
+- Maria Cielo Bagsican — Épée U-13 féminin, division 1 (8e sur 17)
+- Olivier Larocque — Épée U-15 masculin, division 1 (5e sur 35)
+- Flynn Stevens — Sabre cadet masculin (7e sur 26)
+- Simon Jamer — Sabre cadet masculin (10e sur 26)
 
-Les épreuves U-13 et U-15 ont commencé par des rondes de poules — [épée U-13 féminin](https://www.fencingtimelive.com/events/results/85385E2CEEA04097B8BDF005D652DA50), [épée U-15 féminin](https://www.fencingtimelive.com/events/results/4C5B54D8DB694C90A9D339081B1A70B7) et [épée U-15 masculin](https://www.fencingtimelive.com/events/results/6127E543A17C427488635B8A1516A5F0) — qui ont réparti les escrimeurs dans des tableaux d'élimination directe de division 1 et de division 2.
+Les épreuves U-13 et U-15 ont commencé par des rondes de poules — [épée U-13 féminin](https://www.fencingtimelive.com/events/results/85385E2CEEA04097B8BDF005D652DA50), [épée U-15 féminin](https://www.fencingtimelive.com/events/results/4C5B54D8DB694C90A9D339081B1A70B7), [épée U-15 masculin](https://www.fencingtimelive.com/events/results/6127E543A17C427488635B8A1516A5F0) et [sabre U-15 masculin](https://www.fencingtimelive.com/events/results/77B9920794FC4C248F7F033C6FCDAE9C) — qui ont réparti les escrimeurs dans des tableaux d'élimination directe de division 1 et de division 2.
 
-Les résultats des épreuves de fleuret et de sabre de dimanche seront ajoutés dès qu'ils seront disponibles. D'ici là, suivez les résultats en direct sur [FencingTimeLive](https://www.fencingtimelive.com/tournaments/eventSchedule/0DCFC49DD24F4DFB9C472350E8D515C7).
+Bravo aux neuf escrimeurs pour un excellent week-end à Longueuil!
 
 ---
 
@@ -61,3 +65,25 @@ Les résultats des épreuves de fleuret et de sabre de dimanche seront ajoutés 
 | WANG Xinqi | Escrime La Résistance Fencing | 18 |
 | BAGSICAN Maria Cielo | Fundy Fencing Club | 19 |
 | LOSYK Kseniia | Escrime La Résistance Fencing | 20 |
+
+## Jour 2 — dimanche 13 décembre
+
+### [Sabre cadet masculin](https://www.fencingtimelive.com/events/results/3A25CB8804514601AFBAFFD7BCE5C522)
+
+| Nom | Club | Position |
+|---|---|---|
+| STEVENS Flynn | Beaches Sabre Club East | 7 |
+| JAMER Simon | Beaches Sabre Club East | 10 |
+
+### [Fleuret cadet féminin](https://www.fencingtimelive.com/events/results/8F87C364451B4C7DB92A4C970BDD07E9)
+
+| Nom | Club | Position |
+|---|---|---|
+| JAMER Shiloh | Beaches Sabre Club East | 10 |
+
+### [Sabre U-15 masculin — division 1](https://www.fencingtimelive.com/events/results/A43A6E5DC5B84BFEB123865D87E888B5)
+
+| Nom | Club | Position |
+|---|---|---|
+| 🥈 JAMER Simon | Beaches Sabre Club East | 2 |
+| HALLETT Jace | Beaches Sabre Club East | 23 |
